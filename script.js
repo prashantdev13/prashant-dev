@@ -1,13 +1,13 @@
 const items = [
-  { title: "Crocodile Dash", desc: "Flappy-style browser game published on itch.io.", badge: "GAME // LIVE", note: "Built with fast arcade loop and zero-coin focus." },
-  { title: "Harborline Invoice AI", desc: "Web app deployed live on Vercel.", badge: "WEB // VERCEL", note: "Deployed directly from repository workflow." },
-  { title: "Mirkuk News", desc: "Static web project live on GitHub Pages.", badge: "WEB // PAGES", note: "Clean fast-loading front-end build." }
+  { title: "Crocodile Dash", desc: "Fast-paced browser arcade game published on itch.io.", badge: "GAME // ITCH.IO", note: "Built for quick replayability and clean browser play." },
+  { title: "Pulse Shift", desc: "Interactive browser build focused on timing and motion.", badge: "WEB // BUILD", note: "Lightweight front-end experiment crafted with AI workflows." }
 ];
 
 const list = document.getElementById("shipped-list");
 const noteBox = document.getElementById("build-note");
 
 if (list) {
+  list.innerHTML = "";
   items.forEach((it) => {
     const row = document.createElement("div");
     row.className = "ship-item";
